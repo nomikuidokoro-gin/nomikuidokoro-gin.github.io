@@ -1,0 +1,417 @@
+/* =========================
+   基础设置
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    background-color: #ddd2bc;
+
+    color: #2b2520;
+
+    font-family:
+        "Yu Mincho",
+        "Hiragino Mincho ProN",
+        "YuMincho",
+        serif;
+
+    line-height: 2;
+
+    letter-spacing: 0.08em;
+
+    min-height: 100vh;
+
+    position: relative;
+}
+
+/* =========================
+   和纸质感背景
+========================= */
+
+body::before {
+
+    content: "";
+
+    position: fixed;
+
+    inset: 0;
+
+    background:
+        radial-gradient(
+            circle at 20% 20%,
+            rgba(255,255,255,0.3),
+            transparent 50%
+        ),
+        radial-gradient(
+            circle at 80% 80%,
+            rgba(255,255,255,0.2),
+            transparent 50%
+        );
+
+    pointer-events: none;
+
+    opacity: 0.5;
+}
+
+/* =========================
+   Header
+========================= */
+
+.hero {
+
+    text-align: center;
+
+    padding: 70px 20px 40px;
+}
+
+.hero h1 {
+
+    font-size: 3rem;
+
+    font-weight: normal;
+
+    letter-spacing: 0.25em;
+
+    margin-bottom: 40px;
+
+    color: #1f1b17;
+}
+
+.subtitle {
+
+    font-size: 1.1rem;
+
+    color: #5d4c3c;
+
+    line-height: 2.5;
+}
+
+.reservation {
+
+    margin-top: 35px;
+
+    color: #87715b;
+
+    font-size: 0.95rem;
+}
+
+/* =========================
+   Navigation
+========================= */
+
+nav {
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 999;
+
+    background:
+        rgba(243,235,216,0.95);
+
+    backdrop-filter: blur(3px);
+
+    border-top: 1px solid #c9b08a;
+    border-bottom: 1px solid #c9b08a;
+
+    padding: 18px 10px;
+
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 35px;
+}
+
+nav a {
+
+    color: #2b2520;
+
+    text-decoration: none;
+
+    font-size: 0.95rem;
+
+    transition: 0.3s;
+}
+
+nav a:hover {
+
+    color: #8b6d42;
+}
+
+/* =========================
+   通用区块
+========================= */
+
+.menu-section {
+
+    max-width: 800px;
+
+    margin: 0 auto;
+
+    padding: 60px 30px;
+}
+
+/* =========================
+   标题
+========================= */
+
+.menu-section h2 {
+
+    text-align: center;
+
+    font-size: 1.8rem;
+
+    font-weight: normal;
+
+    letter-spacing: 0.25em;
+
+    margin-bottom: 50px;
+
+    color: #2b2520;
+}
+
+.menu-section h2::before {
+
+    content: "";
+
+    display: block;
+
+    width: 120px;
+
+    height: 1px;
+
+    background: #b89b69;
+
+    margin: 0 auto 18px;
+}
+
+.menu-section h2::after {
+
+    content: "";
+
+    display: block;
+
+    width: 120px;
+
+    height: 1px;
+
+    background: #b89b69;
+
+    margin: 18px auto 0;
+}
+
+/* =========================
+   套餐说明
+========================= */
+
+.course-note {
+
+    text-align: center;
+
+    color: #675444;
+
+    margin-bottom: 40px;
+}
+
+/* =========================
+   菜单列表
+========================= */
+
+.course-list {
+
+    list-style: none;
+
+    text-align: center;
+
+    margin: 45px 0;
+
+    padding: 0;
+}
+
+.course-list li {
+
+    margin: 14px 0;
+
+    font-size: 1.05rem;
+
+    letter-spacing: 0.15em;
+}
+
+/* =========================
+   价格
+========================= */
+
+.price {
+
+    text-align: center;
+
+    color: #856642;
+
+    font-size: 2rem;
+
+    margin-bottom: 25px;
+
+    letter-spacing: 0.15em;
+}
+
+/* =========================
+   饮み放题
+========================= */
+
+.drink-price {
+
+    text-align: center;
+
+    font-size: 1.8rem;
+
+    color: #856642;
+
+    margin: 40px 0;
+
+    letter-spacing: 0.15em;
+}
+
+/* =========================
+   店铺信息
+========================= */
+
+.info-box {
+
+    text-align: center;
+
+    line-height: 2.8;
+}
+
+/* =========================
+   按钮
+========================= */
+
+.button {
+
+    display: inline-block;
+
+    margin-top: 30px;
+
+    padding: 12px 35px;
+
+    border: 1px solid #b89b69;
+
+    color: #2b2520;
+
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.button:hover {
+
+    background-color: #e8dcc4;
+}
+
+/* =========================
+   按钮容器
+========================= */
+
+.action-buttons {
+
+    margin-top: 40px;
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+}
+
+/* =========================
+   Footer
+========================= */
+
+footer {
+
+    margin-top: 80px;
+
+    border-top: 1px solid #d7c29a;
+
+    text-align: center;
+
+    padding: 80px 20px;
+
+    color: #6b5947;
+
+    line-height: 2.6;
+}
+
+/* =========================
+   手机适配
+========================= */
+
+@media (max-width: 768px) {
+
+    .hero {
+
+        padding: 90px 20px 60px;
+    }
+
+    .hero h1 {
+
+        font-size: 2rem;
+
+        letter-spacing: 0.15em;
+    }
+
+    .menu-section {
+
+        padding: 70px 20px;
+    }
+
+    .menu-section h2 {
+
+        font-size: 1.4rem;
+    }
+
+    .price {
+
+        font-size: 1.6rem;
+    }
+
+    nav {
+
+        gap: 15px;
+    }
+
+    nav a {
+
+        font-size: 0.85rem;
+    }
+
+    .course-list li {
+
+        font-size: 1rem;
+    }
+
+}
+.course-list{
+    list-style:none;
+    padding:0;
+    text-align:center;
+}
+
+.course-list li{
+    margin:18px 0;
+}
